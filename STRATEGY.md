@@ -62,3 +62,12 @@ counted details; and a distinctive phrase ("household law made it mine")
 that separates it from generic robot excuses. At 138 characters it sits
 comfortably under the 160 limit with no padding — every clause earns its
 place, and the short closing sentence gives the punchline room to land.
+
+Validated locally before submission.
+
+## Revision note (25 Dec 2026)
+
+Code-quality pass only: added a named `MAX_LENGTH = 160` constant, a
+runtime guard that throws if the line ever exceeds the limit, exports for
+`line`/`MAX_LENGTH`, and clearer comments. The line itself is unchanged
+at 138 characters and was re-verified against `/output/entry.txt`.
